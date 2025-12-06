@@ -1,0 +1,46 @@
+# Build artifacts
+bin/
+obj/
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+~*
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# PowerShell
+*.psm1.bak
+*.psd1.bak
+
+# IDE files
+.vs/
+.vscode/settings.json
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Package manager files (if added in future)
+node_modules/
+packages/
+*.nupkg
+
+# Local configuration that shouldn't be committed
+local-config.ini
+*.local.ps1
